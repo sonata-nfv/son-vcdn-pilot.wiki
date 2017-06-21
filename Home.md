@@ -1,5 +1,5 @@
 # Introduction 
-
+This use case focuses on showcasing and assessing the SONATA system capabilities in order to enhance a virtual CDN service with features like elasticity and programmability. The business case of Content Delivery Networks is well established in the current telecommunications environment. A series of business relationships are affected by various deployment scenarios that are possible within the current setting. SONATA is building upon the aforementioned status in order to allow for an enhanced vCDN service, focused around enablers provided by the Service Platform that allow high levels of programmability and flexibility.
 # Demo scenarios
 Two scenarios are anticipated for this pilot, namely:
 * Classic vCDN mode: Content originates from a single content provider or multiple ones, distributed across the vCaches and eventually delivered to a huge number of subscribers. This scenario will be used to highlight placement and scaling functionalities of the SONATA SP.
